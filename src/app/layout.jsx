@@ -1,4 +1,5 @@
 import { Space_Grotesk } from "next/font/google";
+import Footer from "@/components/layout/Footer";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -37,6 +38,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={spaceGrotesk.variable}>
       <body className="bg-mist font-sans">{children}</body>
+      <Footer />
     </html>
   );
 }
